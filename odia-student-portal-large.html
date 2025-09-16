@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ଓଡ଼ିଆ ଛାତ୍ର ପ୍ରାକ୍ଟିସ୍ ପୋର୍ଟାଲ — Class 6+</title>
+  <style>
+    :root{
+      --brand:#0b6e4f; --muted:#666; --card:#ffffff;
+      --bg:#f3f7f6; --accent:#0b8a61;
+    }
+    body{font-family: "Noto Sans Oriya", sans-serif; margin:0; background:var(--bg); color:#0b2b23;}
+    header{background:var(--brand); color:white; padding:18px 14px; text-align:center;}
+    header h1{margin:0;font-size:20px;}
+    .container{max-width:1000px;margin:18px auto;padding:10px;}
+    nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:14px;}
+    nav a{background:var(--card);padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--brand);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,0.08);}
+    .row{display:grid;grid-template-columns:1fr 320px;gap:16px;}
+    @media(max-width:880px){ .row{grid-template-columns:1fr;} .side{order:2} }
+    .card{background:var(--card);padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(11,46,37,0.06);}
+    h2{margin:6px 0 12px 0;color:var(--brand);}
+    .question{padding:10px;border-radius:8px;margin-bottom:8px;background:#fbfffd;border:1px solid rgba(11,138,97,0.06);}
+    .qnum{font-weight:700;color:var(--muted);margin-bottom:6px;}
+    .controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;}
+    .btn{background:var(--accent);color:white;padding:8px 10px;border-radius:8px;border:none;cursor:pointer;}
+    .btn.secondary{background:#eee;color:var(--brand);}
+    .answers-list{max-height:560px;overflow:auto;padding-right:6px;}
+    .small{font-size:13px;color:var(--muted);}
+    footer{text-align:center;padding:12px;color:var(--muted);font-size:13px;margin-top:18px;}
+    /* answer anchors highlight */
+    .ans-item{padding:8px;border-bottom:1px dashed #eee;}
+    .subject-title{font-weight:700;color:#094; margin-top:6px;}
+    .note{background:#fffbe6;padding:8px;border-radius:8px;border:1px solid #fff0b3;margin-bottom:10px;}
+    /* search */
+    .searchBox{display:flex;gap:8px;margin-bottom:12px;}
+    .searchBox input{flex:1;padding:8px;border-radius:8px;border:1px solid #ddd;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ଓଡ଼ିଆ ଛାତ୍ର ପ୍ରାକ୍ଟିସ୍ ପୋର୍ଟାଲ — Math | Odia | English | History</h1>
+    <div class="small">ଶିକ୍ଷକଙ୍କ ପାଇଁ: ପ୍ରତ୍ୟେକ ବିଷୟରେ 50 ଟି Short Questions ଓ ଅନ୍ୟ ଶାଖାରେ Answers ଦିଆଯାଇଛି।</div>
+  </header>
+
+  <div class="container">
+    <nav>
+      <a href="#math">ଗଣିତ (Math)</a>
+      <a href="#odia">ଓଡ଼ିଆ (Odia)</a>
+      <a href="#english">English</a>
+      <a href="#history">History</a>
+      <a href="#answers">Answers (ଉତ୍ତର)</a>
+      <a href="#howto">Use / ନିର୍ଦ୍ଦେଶ</a>
+    </nav>
+
+    <div class="row">
+      <!-- main column -->
+      <main>
+
+        <!-- HOWTO -->
+        <section id="howto" class="card">
+          <h2>Use Guide (କିପରି ବ୍ୟବହାର କରିବେ)</h2>
+          <p class="small">1) ପ୍ରଶ୍ନ ପଢ଼ନ୍ତୁ → ଲେଖିବାକୁ ପ୍ରୋଯୋଜନ ହେଲେ ନୋଟ୍/ଚିଟ୍ରେ ଲେଖନ୍ତୁ । 2) ଯଦି ଅନଲାଇନ୍ ଚେକ୍ କରିବାକୁ ଚାହାଁନ୍ତି → <strong>Answers</strong> ପୃଷ୍ଠାକୁ ଯାଆନ୍ତୁ (ନେଭିଗେସନ୍ ରେ Answers ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ) । 3) ଅଧ୍ୟୟନକୁ ଟ୍ରାକ୍ କରିବା ପାଇଁ ଆପଣ ଜଣେ ଶିକ୍ଷକଙ୍କୁ ବସ୍ତୁଗତ ରିସୋର୍ସ ଦେଇ ପାରିବେ ।</p>
+          <div class="note">Teacher note: ଆପଣ ଏହି ଫାଇଲ୍‌କୁ ଏକ୍ସଟେନ୍ସନ୍ ଭାବରେ ଛାତ୍ରଙ୍କ ସହ ଶେୟାର କରିପାରିବେ। ପରେ ଆପଣ ଚାହାଲେ ପ୍ରଶ୍ନ/ଉତ୍ତର ସଂଖ୍ୟା ବଢ଼ାଇ ପାରିବେ।</div>
+        </section>
+
+        <!-- MATH -->
+        <section id="math" class="card" aria-labelledby="math">
+          <h2>ଗଣିତ — 50 Short Questions</h2>
+          <p class="small">(ସମସ୍ତ ପ୍ରଶ୍ନ Short/ସିଧା — ଉତ୍ତର ଉତ୍ତର ଶାଖା <a href="#answers">Answers</a> ରେ ମିଳିବ)</p>
+
+          <!-- We'll list 50 math questions as simple items -->
+          <div id="math-questions">
+            <!-- We'll generate programmatically in JS; but to keep file standalone, list them as static blocks -->
+            <!-- For brevity each question is placed in .question -->
+            <!-- 1-50 math -->
+            <div class="question"><div class="qnum">1.</div> 125 × 24 = ?</div>
+            <div class="question"><div class="qnum">2.</div> 84 ÷ 7 = ?</div>
+            <div class="question"><div class="qnum">3.</div> 2³ + 3² = ?</div>
+            <div class="question"><div class="qnum">4.</div> 40 ମି × 25 ମି କ୍ଷେତ୍ରର କ୍ଷେତ୍ରଫଳ = ?</div>
+            <div class="question"><div class="qnum">5.</div> √144 = ?</div>
+            <div class="question"><div class="qnum">6.</div> 7 × 8 + 10 = ?</div>
+            <div class="question"><div class="qnum">7.</div> ଏକ ବୃତ୍ତର ବ୍ୟାସ 14 ସେ.ମି. । ପରିଧି = ?</div>
+            <div class="question"><div class="qnum">8.</div> 25% of 200 = ?</div>
+            <div class="question"><div class="qnum">9.</div> 3/4 + 2/4 = ?</div>
+            <div class="question"><div class="qnum">10.</div> 90° କୁ କ’ଣ କୁହାଯାଏ?</div>
+
+            <div class="question"><div class="qnum">11.</div> 15 × 12 = ?</div>
+            <div class="question"><div class="qnum">12.</div> 1000 − 357 = ?</div>
+            <div class="question"><div class="qnum">13.</div> 45% of 400 = ?</div>
+            <div class="question"><div class="qnum">14.</div> 9 × 9 = ?</div>
+            <div class="question"><div class="qnum">15.</div> 81 ÷ 9 = ?</div>
+            <div class="question"><div class="qnum">16.</div> 5/8 − 1/4 = ?</div>
+            <div class="question"><div class="qnum">17.</div> LCM of 6 and 8 = ?</div>
+            <div class="question"><div class="qnum">18.</div> HCF of 12 and 18 = ?</div>
+            <div class="question"><div class="qnum">19.</div> Convert 0.75 to fraction = ?</div>
+            <div class="question"><div class="qnum">20.</div> Perimeter of rectangle with l=12, b=5 = ?</div>
+
+            <div class="question"><div class="qnum">21.</div> 14 × 11 = ?</div>
+            <div class="question"><div class="qnum">22.</div> 360 ÷ 6 = ?</div>
+            <div class="question"><div class="qnum">23.</div> If x+5=12, x = ?</div>
+            <div class="question"><div class="qnum">24.</div> 7² = ?</div>
+            <div class="question"><div class="qnum">25.</div> 2/3 of 60 = ?</div>
+            <div class="question"><div class="qnum">26.</div> 0.25 as percentage = ?</div>
+            <div class="question"><div class="qnum">27.</div> Area of square side 9 cm = ?</div>
+            <div class="question"><div class="qnum">28.</div> Simplify: 5×(3+2) = ?</div>
+            <div class="question"><div class="qnum">29.</div> 100 − (25 + 30) = ?</div>
+            <div class="question"><div class="qnum">30.</div> 11 × 11 = ?</div>
+
+            <div class="question"><div class="qnum">31.</div> 48 ÷ 8 = ?</div>
+            <div class="question"><div class="qnum">32.</div> Convert 3/5 to decimal = ?</div>
+            <div class="question"><div class="qnum">33.</div> 18 + 27 = ?</div>
+            <div class="question"><div class="qnum">34.</div> 6 × 7 = ?</div>
+            <div class="question"><div class="qnum">35.</div> 2⁵ = ?</div>
+            <div class="question"><div class="qnum">36.</div> 300 ÷ 25 = ?</div>
+            <div class="question"><div class="qnum">37.</div> 5² + 6² = ?</div>
+            <div class="question"><div class="qnum">38.</div> 2/5 of 75 = ?</div>
+            <div class="question"><div class="qnum">39.</div> Simple interest on ₹1000 at 5% for 1 year = ?</div>
+            <div class="question"><div class="qnum">40.</div> 0.4 × 100 = ?</div>
+
+            <div class="question"><div class="qnum">41.</div> 27 + 13 = ?</div>
+            <div class="question"><div class="qnum">42.</div> 14² = ?</div>
+            <div class="question"><div class="qnum">43.</div> 5/6 − 1/3 = ?</div>
+            <div class="question"><div class="qnum">44.</div> Multiply: 25 × 4 = ?</div>
+            <div class="question"><div class="qnum">45.</div> 720 ÷ 8 = ?</div>
+            <div class="question"><div class="qnum">46.</div> 13 × 3 = ?</div>
+            <div class="question"><div class="qnum">47.</div> If y−7=10, y = ?</div>
+            <div class="question"><div class="qnum">48.</div> 1/2 of 160 = ?</div>
+            <div class="question"><div class="qnum">49.</div> 0.125 as fraction = ?</div>
+            <div class="question"><div class="qnum">50.</div> Area of triangle base 10 height 6 = ?</div>
+
+          </div>
+        </section>
+
+        <!-- ODIA -->
+        <section id="odia" class="card">
+          <h2>ଓଡ଼ିଆ — 50 Short Questions</h2>
+          <p class="small">(Grammar, Vocabulary, ବାକ୍ୟଗଠନ — ଉତ୍ତର ଉତ୍ତର <a href="#answers">Answers</a> ରେ)</p>
+
+          <div id="odia-questions">
+            <div class="question"><div class="qnum">1.</div> "ଗଛ" କଥାଟି କ'ଣ ପ୍ରକାର ଶବ୍ଦ? (ନାମ/କ୍ରିୟା/ବିଶେଷଣ)</div>
+            <div class="question"><div class="qnum">2.</div> "ତିନି" କୁ ଏକ English ଶବ୍ଦ ଲେଖ।</div>
+            <div class="question"><div class="qnum">3.</div> "ଲେଖ" ବାକ୍ୟରେ କ'ଣ ଧାତୁ? (କ୍ରିୟା କି?)</div>
+            <div class="question"><div class="qnum">4.</div> "ସେ" ଓ "ସେମାନେ" ମଧ୍ୟରେ ଫରକ କ'ଣ?</div>
+            <div class="question"><div class="qnum">5.</div> "ଶିକ୍ଷକ" ଶବ୍ଦର plural form କ'ଣ?</div>
+            <div class="question"><div class="qnum">6.</div> "ବଡ଼" ର antonym (ପ୍ରତିଶବ୍ଦ) କ'ଣ?</div>
+            <div class="question"><div class="qnum">7.</div> "ଖାଇଲେ" ଶବ୍ଦଟି କେଉଁ କାଳ (tense) ରେ ଅଛି?</div>
+            <div class="question"><div class="qnum">8.</div> "ଆମ" ଓ "ଆମର" ମଧ୍ୟରେ ଭିନ୍ନତା କ'ଣ?</div>
+            <div class="question"><div class="qnum">9.</div> "ଓଡ଼ିଆ" ଶବ୍ଦର part of speech କ'ଣ?</div>
+            <div class="question"><div class="qnum">10.</div> "ବନ୍ଧୁ" ର Synonym ଲେଖ।</div>
+
+            <div class="question"><div class="qnum">11.</div> "ରାତି" ଶବ୍ଦ କେବେ ବ୍ୟବହାର କରାଯାଏ? (context)</div>
+            <div class="question"><div class="qnum">12.</div> ବାକ୍ୟ ଲିଖ: "ତୁମେ ଆସିଲେ" — ଏକ polite ରୂପ କହ।</div>
+            <div class="question"><div class="qnum">13.</div> "ଛାତ୍ର" ଓ "ଛାତ୍ରୀ" ମଧ୍ୟରେ ଲିଙ୍ଗ ଭିନ୍ନତା କହ।</div>
+            <div class="question"><div class="qnum">14.</div> "ନଦୀ" ନାମ ଲିଖ।</div>
+            <div class="question"><div class="qnum">15.</div> "ପ୍ରଶ୍ନ" କ'ଣ ପଦ (part of speech)?</div>
+            <div class="question"><div class="qnum">16.</div> "ଆସ" ଶବ୍ଦର polite form ଲେଖ।</div>
+            <div class="question"><div class="qnum">17.</div> "୧ + ୧ = ୨" — ଏହାକୁ ଓଡ଼ିଆରେ କିପରି ଲେଖିବେ?</div>
+            <div class="question"><div class="qnum">18.</div> "ଶିକ୍ଷା" ଶବ୍ଦର ସମାନାର୍ଥକ (synonym) ଲେଖ।</div>
+            <div class="question"><div class="qnum">19.</div> "ବହୁତ" ର opposite କ'ଣ?</div>
+            <div class="question"><div class="qnum">20.</div> "ଦିନ" ଓ "ରାତି" ମଧ୍ୟରେ ଭିନ୍ନତା ବ୍ୟାଖ୍ୟା କର।</div>
+
+            <div class="question"><div class="qnum">21.</div> ବାକ୍ୟ ସଠିକ କର: "ମୁଁ ବଉଇଁ ବଜାଇଲି"</div>
+            <div class="question"><div class="qnum">22.</div> "ଗୀତ" ଶବ୍ଦର plural form କ'ଣ?</div>
+            <div class="question"><div class="qnum">23.</div> "ଅଭ୍ୟାସ" ଶବ୍ଦ ଉଚ୍ଚାରଣ କରିଲେ କ'ଣ ମାନେ?</div>
+            <div class="question"><div class="qnum">24.</div> "ସୁନ୍ଦର" ର synonym ଲେଖ।</div>
+            <div class="question"><div class="qnum">25.</div> "କାହାକୁ?" — ଏହା କି ପ୍ରଶ୍ନ ପ୍ରକାର?</div>
+            <div class="question"><div class="qnum">26.</div> "ମୋର ପେନ୍" ର possessive form କ'ଣ?</div>
+            <div class="question"><div class="qnum">27.</div> ବାକ୍ୟ ଲିଖ: ମୋ ବଡ଼ ଭାଇ ଆସିଛି (past tense)</div>
+            <div class="question"><div class="qnum">28.</div> "ଝିଅ" ଓ "କନ୍ୟା" ମଧ୍ୟରେ କି ଭିନ୍ନତା?</div>
+            <div class="question"><div class="qnum">29.</div> "ଗା" ଶବ୍ଦର plural କ'ଣ?</div>
+            <div class="question"><div class="qnum">30.</div> "ପରୀକ୍ଷା" ର synonyms କ'ଣ?</div>
+
+            <div class="question"><div class="qnum">31.</div> "ତୁମ" vs "ତୁମର" — explain</div>
+            <div class="question"><div class="qnum">32.</div> "ଓଡ଼ିଆ" ଭାଷାର ଲିପିର ନାମ କ'ଣ?</div>
+            <div class="question"><div class="qnum">33.</div> "ସଲାହ" ର antonym କ'ଣ?</div>
+            <div class="question"><div class="qnum">34.</div> "ଚାଲ" ଶବ୍ଦର polite form ଲେଖ।</div>
+            <div class="question"><div class="qnum">35.</div> "ଶୂନ୍ୟ" ର English ଅର୍ଥ କ'ଣ?</div>
+            <div class="question"><div class="qnum">36.</div> "ପଠ" ଓ "ଲେଖ" ମଧ୍ୟରେ ଭିନ୍ନତା କହ।</div>
+            <div class="question"><div class="qnum">37.</div> "ଦୟା" ର synonym ଲେଖ।</div>
+            <div class="question"><div class="qnum">38.</div> "ଅନୁବାଦ" କ'ଣ? ସଂକ୍ଷେପରେ କହ।</div>
+            <div class="question"><div class="qnum">39.</div> "ସବୁଠାରୁ" ର comparative/ superlative ଉଦାହରଣ ଦିଅ।</div>
+            <div class="question"><div class="qnum">40.</div> "ଘରେ" ଓ "ଘର" ମଧ୍ୟରେ କ'ଣ ତଫାତ?</div>
+
+            <div class="question"><div class="qnum">41.</div> ଏକ ସରଳ ପ୍ରଶ୍ନ (question) ଲେଖ ଓଡ଼ିଆରେ।</div>
+            <div class="question"><div class="qnum">42.</div> "କିଏ?" କ’ଣ ପ୍ରଶ୍ନ ପ୍ରକାର?</div>
+            <div class="question"><div class="qnum">43.</div> "ମୋ" ବଦଳରେ କଣ ଲେଖିବେ (formal)?</div>
+            <div class="question"><div class="qnum">44.</div> "ଶାଶ୍ୱତ" ଶବ୍ଦର ଅର୍ଥ କ'ଣ?</div>
+            <div class="question"><div class="qnum">45.</div> "ଶୁଭ ସକାଳ" କୁ ଓଡ଼ିଆରେ କିଭଳି ଲେଖିବେ? (greeting)</div>
+            <div class="question"><div class="qnum">46.</div> "ତୁମେ" ର respectful form କ'ଣ?</div>
+            <div class="question"><div class="qnum">47.</div> "ବର୍ଷ" କେତେ ଦିନର? (ସମ୍ପୂର୍ଣ୍ଣ ଉତ୍ତର)</div>
+            <div class="question"><div class="qnum">48.</div> "ପ୍ରକୃତି" ର English ଅର୍ଥ କ'ଣ?</div>
+            <div class="question"><div class="qnum">49.</div> "ଶୁଣ" ଶବ୍ଦର imperative (ଆଦେଶ) କ’ଣ?</div>
+            <div class="question"><div class="qnum">50.</div> ଓଡ଼ିଆରେ "Thank you" କେମିତି ଲେଖିବେ?</div>
+
+          </div>
+        </section>
+
+        <!-- ENGLISH -->
+        <section id="english" class="card">
+          <h2>English — 50 Short Questions</h2>
+          <p class="small">(Basic grammar, synonyms, antonyms, short answers — answers in <a href="#answers">Answers</a>)</p>
+
+          <div id="eng-questions">
+            <div class="question"><div class="qnum">1.</div> What is the plural of "child"?</div>
+            <div class="question"><div class="qnum">2.</div> Synonym of "happy"?</div>
+            <div class="question"><div class="qnum">3.</div> Antonym of "fast"?</div>
+            <div class="question"><div class="qnum">4.</div> Fill: She ___ (go) to school yesterday.</div>
+            <div class="question"><div class="qnum">5.</div> Change to past tense: "I eat an apple."</div>
+            <div class="question"><div class="qnum">6.</div> What is a noun? Give one example.</div>
+            <div class="question"><div class="qnum">7.</div> What is an adjective? Give one example.</div>
+            <div class="question"><div class="qnum">8.</div> Choose correct: "Their/There/They’re book."</div>
+            <div class="question"><div class="qnum">9.</div> Make negative: "He is coming."</div>
+            <div class="question"><div class="qnum">10.</div> Synonym of "big"?</div>
+
+            <div class="question"><div class="qnum">11.</div> Antonym of "cold"?</div>
+            <div class="question"><div class="qnum">12.</div> Plural of "box"?</div>
+            <div class="question"><div class="qnum">13.</div> Fill: They ___ (play) football now.</div>
+            <div class="question"><div class="qnum">14.</div> Correct the sentence: "She don't like tea."</div>
+            <div class="question"><div class="qnum">15.</div> Choose correct article: "___ apple a day keeps doctor away."</div>
+            <div class="question"><div class="qnum">16.</div> What is a verb? Example.</div>
+            <div class="question"><div class="qnum">17.</div> Form a sentence with 'because'.</div>
+            <div class="question"><div class="qnum">18.</div> Synonym of "smart"?</div>
+            <div class="question"><div class="qnum">19.</div> Antonym of "love"?</div>
+            <div class="question"><div class="qnum">20.</div> What is the past of "write"?</div>
+
+            <div class="question"><div class="qnum">21.</div> Plural of "mouse"?</div>
+            <div class="question"><div class="qnum">22.</div> Fill: I have ___ (two/to/too) pens.</div>
+            <div class="question"><div class="qnum">23.</div> Choose correct preposition: "She is good ___ math."</div>
+            <div class="question"><div class="qnum">24.</div> Make question: "He is reading."</div>
+            <div class="question"><div class="qnum">25.</div> What is opposite of "noisy"?</div>
+            <div class="question"><div class="qnum">26.</div> Synonym of "small"?</div>
+            <div class="question"><div class="qnum">27.</div> Change to plural: "A red car."</div>
+            <div class="question"><div class="qnum">28.</div> Past tense of "see"?</div>
+            <div class="question"><div class="qnum">29.</div> Fill: "She ___ a song." (sing/sang)</div>
+            <div class="question"><div class="qnum">30.</div> What is an adverb? Example.</div>
+
+            <div class="question"><div class="qnum">31.</div> Make sentence using 'very'.</div>
+            <div class="question"><div class="qnum">32.</div> Plural of 'leaf'?</div>
+            <div class="question"><div class="qnum">33.</div> Antonym of 'happy'?</div>
+            <div class="question"><div class="qnum">34.</div> Choose: 'its' or 'it’s' — meaning of each.</div>
+            <div class="question"><div class="qnum">35.</div> Fill: "I ___ (am/is/are) a student."</div>
+            <div class="question"><div class="qnum">36.</div> What is a pronoun? Example.</div>
+            <div class="question"><div class="qnum">37.</div> Make negative: "They will come."</div>
+            <div class="question"><div class="qnum">38.</div> Synonym of 'begin'?</div>
+            <div class="question"><div class="qnum">39.</div> Past tense of 'bring'?</div>
+            <div class="question"><div class="qnum">40.</div> Change to comparative: 'good' → ?</div>
+
+            <div class="question"><div class="qnum">41.</div> Choose correct: 'affect' or 'effect' — give simple meaning.</div>
+            <div class="question"><div class="qnum">42.</div> Fill: "He ___ already eaten." (have/has)</div>
+            <div class="question"><div class="qnum">43.</div> What is plural of 'child'?</div>
+            <div class="question"><div class="qnum">44.</div> Antonym of 'full'?</div>
+            <div class="question"><div class="qnum">45.</div> Fill: 'She ___ (can/could) swim when young.'</div>
+            <div class="question"><div class="qnum">46.</div> What is a conjunction? Example.</div>
+            <div class="question"><div class="qnum">47.</div> Make sentence: 'If it rains ...'</div>
+            <div class="question"><div class="qnum">48.</div> Synonym of 'help'?</div>
+            <div class="question"><div class="qnum">49.</div> Past tense of 'teach'?</div>
+            <div class="question"><div class="qnum">50.</div> Form question from: 'She likes mangoes.'</div>
+
+          </div>
+        </section>
+
+        <!-- HISTORY -->
+        <section id="history" class="card">
+          <h2>History — 50 Short Questions</h2>
+          <p class="small">(India/Odisha focused short factual questions — answers at <a href="#answers">Answers</a>)</p>
+
+          <div id="hist-questions">
+            <div class="question"><div class="qnum">1.</div> Who was the first Prime Minister of India?</div>
+            <div class="question"><div class="qnum">2.</div> In which year did India gain independence?</div>
+            <div class="question"><div class="qnum">3.</div> Who wrote the National Anthem of India?</div>
+            <div class="question"><div class="qnum">4.</div> Name the ancient Kalinga Emperor who embraced dhamma.</div>
+            <div class="question"><div class="qnum">5.</div> Where is Konark Sun Temple located? (which district/state)</div>
+            <div class="question"><div class="qnum">6.</div> Who led the Dandi March?</div>
+            <div class="question"><div class="qnum">7.</div> In which year was the Quit India Movement?</div>
+            <div class="question"><div class="qnum">8.</div> Who is called the 'Iron Man of India'?</div>
+            <div class="question"><div class="qnum">9.</div> Name the first President of India.</div>
+            <div class="question"><div class="qnum">10.</div> Which state is Utkal in (modern name)?</div>
+
+            <div class="question"><div class="qnum">11.</div> Who discovered India’s independence movement leader Mahatma Gandhi's birthplace?</div>
+            <div class="question"><div class="qnum">12.</div> When was Odisha formed as a separate province/state? (year)</div>
+            <div class="question"><div class="qnum">13.</div> Name an important river of Odisha.</div>
+            <div class="question"><div class="qnum">14.</div> Who was Kharavela? (one-line)</div>
+            <div class="question"><div class="qnum">15.</div> Which famous rock edicts are associated with Ashoka?</div>
+            <div class="question"><div class="qnum">16.</div> Who started the Indian National Congress? (founder)</div>
+            <div class="question"><div class="qnum">17.</div> When did British rule in India begin formally? (year of 1858 significance)</div>
+            <div class="question"><div class="qnum">18.</div> Name one freedom fighter from Odisha.</div>
+            <div class="question"><div class="qnum">19.</div> Where is the Udayagiri & Khandagiri located?</div>
+            <div class="question"><div class="qnum">20.</div> Which battle made Ashoka embrace non-violence?</div>
+
+            <div class="question"><div class="qnum">21.</div> Which Indian leader gave 'Tryst with Destiny' speech?</div>
+            <div class="question"><div class="qnum">22.</div> Name the classical dance form of Odisha.</div>
+            <div class="question"><div class="qnum">23.</div> Which British event in 1857 is famous?</div>
+            <div class="question"><div class="qnum">24.</div> Where is Puri located?</div>
+            <div class="question"><div class="qnum">25.</div> Who was the first woman President of India?</div>
+            <div class="question"><div class="qnum">26.</div> Name one ancient port of Odisha.</div>
+            <div class="question"><div class="qnum">27.</div> Who built the Konark Sun Temple? (dynasty/king)</div>
+            <div class="question"><div class="qnum">28.</div> Which empire was famous for Kalinga? (ancient)</div>
+            <div class="question"><div class="qnum">29.</div> Who is considered the architect of the Indian Constitution?</div>
+            <div class="question"><div class="qnum">30.</div> Name one cultural festival of Odisha.</div>
+
+            <div class="question"><div class="qnum">31.</div> Which movement did Subhas Chandra Bose lead? (short)</div>
+            <div class="question"><div class="qnum">32.</div> Who was the first Indian to win a Nobel Prize? (name)</div>
+            <div class="question"><div class="qnum">33.</div> Where is the Bhubaneswar located? (state)</div>
+            <div class="question"><div class="qnum">34.</div> Name the capital of Odisha.</div>
+            <div class="question"><div class="qnum">35.</div> Who launched the Swadeshi Movement?</div>
+            <div class="question"><div class="qnum">36.</div> When was the Indian Constitution adopted? (date)</div>
+            <div class="question"><div class="qnum">37.</div> Name a famous freedom struggle site in Odisha.</div>
+            <div class="question"><div class="qnum">38.</div> Who was Birsa Munda? (one line)</div>
+            <div class="question"><div class="qnum">39.</div> What was the capital of ancient Kalinga? (if known)</div>
+            <div class="question"><div class="qnum">40.</div> Name one British ruler of India (Governor-General).</div>
+
+            <div class="question"><div class="qnum">41.</div> Which festival celebrates Rath Yatra?</div>
+            <div class="question"><div class="qnum">42.</div> Who wrote 'Discovery of India'?</div>
+            <div class="question"><div class="qnum">43.</div> Name one ancient script found in Odisha.</div>
+            <div class="question"><div class="qnum">44.</div> What is the significance of Chilika Lake?</div>
+            <div class="question"><div class="qnum">45.</div> Who was Utkalamani Gopabandhu Das?</div>
+            <div class="question"><div class="qnum">46.</div> Which freedom fighter is from Cuttack? (name)</div>
+            <div class="question"><div class="qnum">47.</div> Name one colonial-era building in Odisha.</div>
+            <div class="question"><div class="qnum">48.</div> Who fought in the 1857 rebellion in India? (general answer)</div>
+            <div class="question"><div class="qnum">49.</div> What is 'Kalinga' known for historically?</div>
+            <div class="question"><div class="qnum">50.</div> Name one modern leader from Odisha.</div>
+
+        </section>
+
+      </main>
+
+      <!-- sidebar: Answers -->
+      <aside class="side card">
+        <h2 id="answers">Answers (ଉତ୍ତର)</h2>
+        <div class="small">ନିମ୍ନରେ ପ୍ରତ୍ୟେକ ବିଷୟର ଅନୁକ୍ରମିକ ଉତ୍ତର ଦିଆଗଲା — ପ୍ରଶ୍ନ ସଂଖ୍ୟା ଅନୁସାରେ ଖୋଜନ୍ତୁ।</div>
+
+        <div class="searchBox" style="margin-top:8px">
+          <input id="searchAns" placeholder="Search answer (e.g., math 12 or odia 3)" />
+          <button class="btn secondary" onclick="doSearch()">Search</button>
+        </div>
+
+        <div class="answers-list" id="answersList">
+
+          <!-- MATH Answers 1-50 -->
+          <div class="ans-block">
+            <div class="subject-title">Mathematics — ଉତ୍ତର (1–50)</div>
+            <div class="ans-item"><strong>1.</strong> 3000</div>
+            <div class="ans-item"><strong>2.</strong> 12</div>
+            <div class="ans-item"><strong>3.</strong> 17</div>
+            <div class="ans-item"><strong>4.</strong> 1000 m²</div>
+            <div class="ans-item"><strong>5.</strong> 12</div>
+            <div class="ans-item"><strong>6.</strong> 66</div>
+            <div class="ans-item"><strong>7.</strong> 44 ସେ.ମି. (≈ 2πr → 22/7 × 14)</div>
+            <div class="ans-item"><strong>8.</strong> 50</div>
+            <div class="ans-item"><strong>9.</strong> 5/4</div>
+            <div class="ans-item"><strong>10.</strong> ସମକୋଣ (Right angle)</div>
+
+            <div class="ans-item"><strong>11.</strong> 180</div>
+            <div class="ans-item"><strong>12.</strong> 643</div>
+            <div class="ans-item"><strong>13.</strong> 180</div>
+            <div class="ans-item"><strong>14.</strong> 81</div>
+            <div class="ans-item"><strong>15.</strong> 9</div>
+            <div class="ans-item"><strong>16.</strong> 3/8</div>
+            <div class="ans-item"><strong>17.</strong> 24</div>
+            <div class="ans-item"><strong>18.</strong> 6</div>
+            <div class="ans-item"><strong>19.</strong> 3/4</div>
+            <div class="ans-item"><strong>20.</strong> 34 m</div>
+
+            <div class="ans-item"><strong>21.</strong>154</div>
+            <div class="ans-item"><strong>22.</strong> 60</div>
+            <div class="ans-item"><strong>23.</strong> 7</div>
+            <div class="ans-item"><strong>24.</strong> 49</div>
+            <div class="ans-item"><strong>25.</strong> 40</div>
+            <div class="ans-item"><strong>26.</strong> 25%</div>
+            <div class="ans-item"><strong>27.</strong> 81 cm²</div>
+            <div class="ans-item"><strong>28.</strong> 25</div>
+            <div class="ans-item"><strong>29.</strong> 45</div>
+            <div class="ans-item"><strong>30.</strong> 121</div>
+
+            <div class="ans-item"><strong>31.</strong> 6</div>
+            <div class="ans-item"><strong>32.</strong> 0.6</div>
+            <div class="ans-item"><strong>33.</strong> 45</div>
+            <div class="ans-item"><strong>34.</strong> 42</div>
+            <div class="ans-item"><strong>35.</strong> 32</div>
+            <div class="ans-item"><strong>36.</strong> 12</div>
+            <div class="ans-item"><strong>37.</strong> 61</div>
+            <div class="ans-item"><strong>38.</strong> 30</div>
+            <div class="ans-item"><strong>39.</strong> ₹50</div>
+            <div class="ans-item"><strong>40.</strong> 40</div>
+
+            <div class="ans-item"><strong>41.</strong> 40</div>
+            <div class="ans-item"><strong>42.</strong> 196</div>
+            <div class="ans-item"><strong>43.</strong> 1/2</div>
+            <div class="ans-item"><strong>44.</strong> 100</div>
+            <div class="ans-item"><strong>45.</strong> 90</div>
+            <div class="ans-item"><strong>46.</strong> 39</div>
+            <div class="ans-item"><strong>47.</strong> 17</div>
+            <div class="ans-item"><strong>48.</strong> 80</div>
+            <div class="ans-item"><strong>49.</strong> 1/8</div>
+            <div class="ans-item"><strong>50.</strong> 30 (area = 1/2 × base × height = 0.5×10×6)</div>
+          </div>
+
+          <!-- ODIA Answers 1-50 -->
+          <div class="ans-block" style="margin-top:10px">
+            <div class="subject-title">Odia — ଉତ୍ତର (1–50)</div>
+            <div class="ans-item"><strong>1.</strong> "ଗଛ" = ନାମ (Noun)</div>
+            <div class="ans-item"><strong>2.</strong> "ତିନି" = "three" (English)</div>
+            <div class="ans-item"><strong>3.</strong> "ଲେଖ" = କ୍ରିୟା (verb)</div>
+            <div class="ans-item"><strong>4.</strong> "ସେ" = singular third person; "ସେମାନେ" = plural third person</div>
+            <div class="ans-item"><strong>5.</strong> "ଶିକ୍ଷକ" plural = "ଶିକ୍ଷକମାନେ" / "ଶିକ୍ଷକଙ୍କୁ" (context)</div>
+            <div class="ans-item"><strong>6.</strong> antonym of "ବଡ଼" = "ଛୋଟ"</div>
+            <div class="ans-item"><strong>7.</strong> "ଖାଇଲେ" = past tense</div>
+            <div class="ans-item"><strong>8.</strong> "ଆମ" = we; "ଆମର" = our/possessive</div>
+            <div class="ans-item"><strong>9.</strong> "ଓଡ଼ିଆ" = ନାମ (language noun)</div>
+            <div class="ans-item"><strong>10.</strong> "ବନ୍ଧୁ" synonym = "ମିତ୍ର"</div>
+
+            <div class="ans-item"><strong>11.</strong> "ରାତି" = ରାତି/ରାତ୍ରି (night) — ସନ୍ଧ୍ୟା ପରେ ଉପଯୋଗ</div>
+            <div class="ans-item"><strong>12.</strong> polite form: "ଆପଣ ଆସିଲେ?"</div>
+            <div class="ans-item"><strong>13.</strong> "ଛାତ୍ର" = male student; "ଛାତ୍ରୀ" = female student</div>
+            <div class="ans-item"><strong>14.</strong> ନଦୀ ଉଦାହରଣ: "ମହାନଦୀ"</div>
+            <div class="ans-item"><strong>15.</strong> "ପ୍ରଶ୍ନ" = ସଙ୍ଗ୍ରହ/ନାମ (noun)</div>
+            <div class="ans-item"><strong>16.</strong> "ଆସ" polite = "ଆସନ୍ତୁ" / "ଆସନ୍ତୁ ଦୟାକରି"</div>
+            <div class="ans-item"><strong>17.</strong> "ଏକ ଓ ଏକ = ଦୁଇ" → "ଏକ + ଏକ = ଦୁଇ"</div>
+            <div class="ans-item"><strong>18.</strong> "ଶିକ୍ଷା" synonym = "ପାଠ" / "ଶିକ୍ଷାନ"</div>
+            <div class="ans-item"><strong>19.</strong> opposite of "ବହୁତ" = "କମ"</div>
+            <div class="ans-item"><strong>20.</strong> "ଦିନ" = daytime; "ରାତି" = night time</div>
+
+            <div class="ans-item"><strong>21.</strong> Correct: "ମୁଁ ବୁଝିଲି" (depending on intent) — teacher can correct per context</div>
+            <div class="ans-item"><strong>22.</strong> "ଗୀତ" plural = "ଗୀତମାନେ" (contextual)</div>
+            <div class="ans-item"><strong>23.</strong> "ଅଭ୍ୟାସ" = practice/study</div>
+            <div class="ans-item"><strong>24.</strong> synonym of "ସୁନ୍ଦର" = "ରୁପାବଲୀ" / "ଶ୍ରେଷ୍ଠ"</div>
+            <div class="ans-item"><strong>25.</strong> "କାହାକୁ?" = question asking object (whom)</div>
+            <div class="ans-item"><strong>26.</strong> "ମୋର ପେନ୍" possessive = "ମୋର ପେନ୍" (ମୋର = my)</div>
+            <div class="ans-item"><strong>27.</strong> Past tense: "ମୋ ବଡ଼ ଭାଇ ଆସିଥିଲେ।"</div>
+            <div class="ans-item"><strong>28.</strong> "ଝିଅ" and "କନ୍ୟା" both mean girl/ daughter — regional usage differs</div>
+            <div class="ans-item"><strong>29.</strong> "ଗା" plural = "ଗାମାନେ" (contextual) — teacher to adapt</div>
+            <div class="ans-item"><strong>30.</strong> "ପରୀକ୍ଷା" synonyms = "ପରୀକ୍ଷା/ଯାଞ୍ଚ"</div>
+
+            <div class="ans-item"><strong>31.</strong> "ତୁମ" = you (informal); "ତୁମର" = your (possessive)</div>
+            <div class="ans-item"><strong>32.</strong> ଓଡ଼ିଆ ଲିପି = Odia script (Oriya script)</div>
+            <div class="ans-item"><strong>33.</strong> "ସଲାହ" antonym = "ବିରୋଧ" (contextual)</div>
+            <div class="ans-item"><strong>34.</strong> "ଚାଲ" polite = "ଚାଲନ୍ତୁ" / "ଚାଲନ୍ତୁ ଦୟାକରି"</div>
+            <div class="ans-item"><strong>35.</strong> "ଶୂନ୍ୟ" English = "zero"</div>
+            <div class="ans-item"><strong>36.</strong> "ପଠ" = study/lesson; "ଲେଖ" = write</div>
+            <div class="ans-item"><strong>37.</strong> "ଦୟା" synonym = "କୃପା"</div>
+            <div class="ans-item"><strong>38.</strong> "ଅନୁବାଦ" = translation</div>
+            <div class="ans-item"><strong>39.</strong> "ସବୁଠାରୁ" = "most" (superlative)</div>
+            <div class="ans-item"><strong>40.</strong> "ଘରେ" = at home (location); "ଘର" = house (noun)</div>
+
+            <div class="ans-item"><strong>41.</strong> Example question: "ତୁମେ କେଉଁଠାରୁ ଆସିଛ?"</div>
+            <div class="ans-item"><strong>42.</strong> "କିଏ?" = who (person question)</div>
+            <div class="ans-item"><strong>43.</strong> Formal of "ମୋ" = "ମୋର/ମତେ" depending on grammar</div>
+            <div class="ans-item"><strong>44.</strong> "ଶାଶ୍ୱତ" = eternal/permanent</div>
+            <div class="ans-item"><strong>45.</strong> "ଶୁଭ ସକାଳ" = Good Morning (literal)</div>
+            <div class="ans-item"><strong>46.</strong> Respectful for "ତୁମେ" = "ଆପଣ"</div>
+            <div class="ans-item"><strong>47.</strong> 1 ବର୍ଷ = 365 ଦିନ (leap year 366)</div>
+            <div class="ans-item"><strong>48.</strong> "ପ୍ରକୃତି" English = "nature"</div>
+            <div class="ans-item"><strong>49.</strong> Imperative of "ଶୁଣ" = "ଶୁଣନ୍ତୁ" / "ଶୁଣ"</div>
+            <div class="ans-item"><strong>50.</strong> "Thank you" = "ଧନ୍ୟବାଦ"</div>
+          </div>
+
+          <!-- ENGLISH Answers 1-50 -->
+          <div class="ans-block" style="margin-top:10px">
+            <div class="subject-title">English — Answers (1–50)</div>
+            <div class="ans-item"><strong>1.</strong> children</div>
+            <div class="ans-item"><strong>2.</strong> happy → joyful / cheerful</div>
+            <div class="ans-item"><strong>3.</strong> slow</div>
+            <div class="ans-item"><strong>4.</strong> She went to school yesterday.</div>
+            <div class="ans-item"><strong>5.</strong> I ate an apple.</div>
+            <div class="ans-item"><strong>6.</strong> A noun is a naming word. Example: 'book'</div>
+            <div class="ans-item"><strong>7.</strong> Adjective describes a noun. Example: 'big'</div>
+            <div class="ans-item"><strong>8.</strong> Their (possessive) / There (place) / They're (they are)</div>
+            <div class="ans-item"><strong>9.</strong> He is not coming.</div>
+            <div class="ans-item"><strong>10.</strong> large / big</div>
+
+            <div class="ans-item"><strong>11.</strong> hot</div>
+            <div class="ans-item"><strong>12.</strong> boxes</div>
+            <div class="ans-item"><strong>13.</strong> They are playing football now.</div>
+            <div class="ans-item"><strong>14.</strong> She doesn't like tea.</div>
+            <div class="ans-item"><strong>15.</strong> An apple ... (Use 'An')</div>
+            <div class="ans-item"><strong>16.</strong> A verb is an action word. Example: run</div>
+            <div class="ans-item"><strong>17.</strong> I stayed home because it rained.</div>
+            <div class="ans-item"><strong>18.</strong> clever / intelligent</div>
+            <div class="ans-item"><strong>19.</strong> hate</div>
+            <div class="ans-item"><strong>20.</strong> wrote</div>
+
+            <div class="ans-item"><strong>21.</strong> mice</div>
+            <div class="ans-item"><strong>22.</strong> two</div>
+            <div class="ans-item"><strong>23.</strong> at</div>
+            <div class="ans-item"><strong>24.</strong> Is he reading?</div>
+            <div class="ans-item"><strong>25.</strong> quiet</div>
+            <div class="ans-item"><strong>26.</strong> tiny / small</div>
+            <div class="ans-item"><strong>27.</strong> red cars</div>
+            <div class="ans-item"><strong>28.</strong> saw</div>
+            <div class="ans-item"><strong>29.</strong> sang</div>
+            <div class="ans-item"><strong>30.</strong> Adverb modifies verb. Example: quickly</div>
+
+            <div class="ans-item"><strong>31.</strong> She is very happy. (example)</div>
+            <div class="ans-item"><strong>32.</strong> leaves</div>
+            <div class="ans-item"><strong>33.</strong> sad</div>
+            <div class="ans-item"><strong>34.</strong> its = possessive; it's = it is</div>
+            <div class="ans-item"><strong>35.</strong> I am a student.</div>
+            <div class="ans-item"><strong>36.</strong> Pronoun replaces noun. Example: he/she/they</div>
+            <div class="ans-item"><strong>37.</strong> They will not come. / They won't come.</div>
+            <div class="ans-item"><strong>38.</strong> start</div>
+            <div class="ans-item"><strong>39.</strong> brought</div>
+            <div class="ans-item"><strong>40.</strong> better</div>
+
+            <div class="ans-item"><strong>41.</strong> affect (verb) — to influence; effect (noun) — result</div>
+            <div class="ans-item"><strong>42.</strong> He has already eaten.</div>
+            <div class="ans-item"><strong>43.</strong> children</div>
+            <div class="ans-item"><strong>44.</strong> empty</div>
+            <div class="ans-item"><strong>45.</strong> could (depending on intended meaning)</div>
+            <div class="ans-item"><strong>46.</strong> Conjunction joins words. Example: and</div>
+            <div class="ans-item"><strong>47.</strong> If it rains, we will stay inside.</div>
+            <div class="ans-item"><strong>48.</strong> help → aid / assist</div>
+            <div class="ans-item"><strong>49.</strong> taught</div>
+            <div class="ans-item"><strong>50.</strong> Does she like mangoes?</div>
+          </div>
+
+          <!-- HISTORY Answers 1-50 -->
+          <div class="ans-block" style="margin-top:10px">
+            <div class="subject-title">History — Answers (1–50)</div>
+            <div class="ans-item"><strong>1.</strong> Jawaharlal Nehru</div>
+            <div class="ans-item"><strong>2.</strong> 1947</div>
+            <div class="ans-item"><strong>3.</strong> Rabindranath Tagore</div>
+            <div class="ans-item"><strong>4.</strong> Emperor Ashoka</div>
+            <div class="ans-item"><strong>5.</strong> Konark is in Puri district, Odisha</div>
+            <div class="ans-item"><strong>6.</strong> Mahatma Gandhi</div>
+            <div class="ans-item"><strong>7.</strong> 1942</div>
+            <div class="ans-item"><strong>8.</strong> Sardar Vallabhbhai Patel</div>
+            <div class="ans-item"><strong>9.</strong> Dr. Rajendra Prasad</div>
+            <div class="ans-item"><strong>10.</strong> Odisha (Utkal is historic name)</div>
+
+            <div class="ans-item"><strong>11.</strong> (Meaning unclear — birthplace of Gandhi is Porbandar)</div>
+            <div class="ans-item"><strong>12.</strong> 1936 (Odisha formed as separate province on 1 April 1936)</div>
+            <div class="ans-item"><strong>13.</strong> Mahanadi</div>
+            <div class="ans-item"><strong>14.</strong> Kharavela was a ruler of Kalinga (ancient king)</div>
+            <div class="ans-item"><strong>15.</strong> Ashoka's Rock Edicts</div>
+            <div class="ans-item"><strong>16.</strong> A.O. Hume (founder member), Indian National Congress formed in 1885</div>
+            <div class="ans-item"><strong>17.</strong> 1858 (British Crown rule after 1857)</div>
+            <div class="ans-item"><strong>18.</strong> Utkalmani Gopabandhu Das (one of many leaders)</div>
+            <div class="ans-item"><strong>19.</strong> Bhubaneswar / near eastern Odisha (Udayagiri-Khandagiri near Bhubaneswar)</div>
+            <div class="ans-item"><strong>20.</strong> Kalinga War (261 BC) — led Ashoka to embrace dhamma</div>
+
+            <div class="ans-item"><strong>21.</strong> Jawaharlal Nehru</div>
+            <div class="ans-item"><strong>22.</strong> Odissi</div>
+            <div class="ans-item"><strong>23.</strong> The Revolt of 1857 (First War of Independence)</div>
+            <div class="ans-item"><strong>24.</strong> Puri is in Odisha (coastal)</div>
+            <div class="ans-item"><strong>25.</strong> Pratibha Patil</div>
+            <div class="ans-item"><strong>26.</strong> Tamralipta (historical port) / or ancient ports like Kalingapatnam</div>
+            <div class="ans-item"><strong>27.</strong> Built by the Eastern Ganga dynasty (King Narasimhadeva I)</div>
+            <div class="ans-item"><strong>28.</strong> Kalinga (ancient kingdom)</div>
+            <div class="ans-item"><strong>29.</strong> Dr. B.R. Ambedkar (Chairman of Drafting Committee)</div>
+            <div class="ans-item"><strong>30.</strong> Rath Yatra (Puri) / Durga Puja, etc.</div>
+
+            <div class="ans-item"><strong>31.</strong> Subhas Chandra Bose led the Indian National Army and other efforts</div>
+            <div class="ans-item"><strong>32.</strong> Rabindranath Tagore (Nobel Prize in Literature, 1913)</div>
+            <div class="ans-item"><strong>33.</strong> Bhubaneswar is in Odisha</div>
+            <div class="ans-item"><strong>34.</strong> Bhubaneswar</div>
+            <div class="ans-item"><strong>35.</strong> Leaders of the Swadeshi Movement like Bal Gangadhar Tilak (movement details)</div>
+            <div class="ans-item"><strong>36.</strong> 26 January 1950 (Constitution came into effect)</div>
+            <div class="ans-item"><strong>37.</strong> Talcher / Cuttack / Puri (many local sites — teacher adapt)</div>
+            <div class="ans-item"><strong>38.</strong> Birsa Munda was a tribal leader who fought for tribal rights</div>
+            <div class="ans-item"><strong>39.</strong> Historical capitals varied; Kalinga's ancient centers include Tosali (and others)</div>
+            <div class="ans-item"><strong>40.</strong> Lord Canning (Governor-General 1856–1862) — example</div>
+
+            <div class="ans-item"><strong>41.</strong> Rath Yatra celebrates Jagannath in Puri</div>
+            <div class="ans-item"><strong>42.</strong> Jawaharlal Nehru wrote 'Discovery of India' (actually by Nehru)</div>
+            <div class="ans-item"><strong>43.</strong> Brahmi inscriptions and Kharosthi scripts (ancient inscriptions found)</div>
+            <div class="ans-item"><strong>44.</strong> Chilika Lake is Asia's largest brackish water lagoon, important for birds</div>
+            <div class="ans-item"><strong>45.</strong> Utkalamani Gopabandhu Das was a social reformer and poet from Odisha</div>
+            <div class="ans-item"><strong>46.</strong> Madhu Babu / Gopabandhu — teacher may specify particular names</div>  <div class="ans-item"><strong>47.</strong> Cuttack has colonial era buildings like Barabati Fort area</div>
+            <div class="ans-item"><strong>48.</strong> 1857 rebellion was fought by various Indian soldiers and leaders against British East India Company</div>
+            <div class="ans-item"><strong>49.</strong> Kalinga known for maritime trade and the Kalinga War</div>
+            <div class="ans-item"><strong>50.</strong> Example: Naveen Patnaik (modern leader from Odisha)</div>
+          </div>
+
+        </div>
+      </aside>
+    </div>
+
+    <footer class="card">
+      <div>Made for Odisha teachers • Save file as <strong>odia-student-portal-large.html</strong> and open in browser</div>
+      <div class="small">Want this split into separate pages, add timer, scoring, or printable PDFs? Ask and I'll add.</div>
+    </footer>
+  </div>
+
+  <script>
+    // simple anchor scroll behavior
+    document.querySelectorAll('nav a').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+
+    // Simple search: "math 12" or "odia 3" etc
+    function doSearch(){
+      const q = document.getElementById('searchAns').value.trim().toLowerCase();
+      if(!q) return alert('Search ଲେଖନ୍ତୁ (e.g., math 12 or odia 3)');
+      const parts = q.split(/\s+/);
+      let subject = parts[0], num = parts[1] ? parseInt(parts[1]) : null;
+      const blocks = {
+        math: document.querySelectorAll('.ans-block')[0],
+        odia: document.querySelectorAll('.ans-block')[1],
+        english: document.querySelectorAll('.ans-block')[2],
+        history: document.querySelectorAll('.ans-block')[3]
+      };
+      subject = subject.replace(/answers|ans/,'');
+      if(!blocks[subject]) return alert('Subject not found. Use: math, odia, english, history');
+      if(!num) {
+        // scroll to subject answers
+        blocks[subject].scrollIntoView({behavior:'smooth'});
+        return;
+      }
+      // within the block, find the item with leading number
+      const items = blocks[subject].querySelectorAll('.ans-item');
+      for(let it of items){
+        if(it.textContent.trim().startsWith(num + '.')) {
+          it.scrollIntoView({behavior:'smooth',block:'center'});
+          it.style.background = '#fffbeb';
+          setTimeout(()=>{ it.style.background = ''; },2200);
+          return;
+        }
+      }
+      alert('Answer number not found in that subject.');
+    }
+  </script>
+</body>
+</html>
